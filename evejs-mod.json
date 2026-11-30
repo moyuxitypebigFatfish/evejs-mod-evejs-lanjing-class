@@ -4,17 +4,17 @@
     "keyId": "8596438f3c87",
     "name": "神秘大肥鱼"
   },
-  "category": "舰船",
-  "changelog": "",
+  "category": "玩法",
+  "changelog": "增加了皮肤，共享了长须鲸的皮肤",
   "conflicts": [],
   "delisted": false,
-  "description": "大肥鱼与联合矿业重新研发了新的工业旗舰！蓝鲸级，更快的挖矿速度，更快的部署速度。",
+  "description": "新增一艘大肥鱼与联合矿业研发的蓝鲸级，属于长须鲸级的升级款。",
   "displayName": "蓝鲸级（更强的矿业旗舰！）",
   "downloadUrls": [
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-lanjing-class/releases/download/v1.0.5/evejs-lanjing-class-1.0.5.zip"
+      "url": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-lanjing-class/releases/download/v1.0.9/evejs-lanjing-class-1.0.9.zip"
     }
   ],
   "evejsVersions": [
@@ -22,19 +22,17 @@
     "261126.2"
   ],
   "featured": false,
-  "highlights": [
-    "在单机服里新增一艘自制旗舰级工业舰「蓝鲸级」（typeID 990002，蓝图 990003，克隆自长须鲸级/Rorqual），与长须鲸级并存。服务端 loader 在内存注入 itemTypes/shipTypes/typeDogma/shipDogmaAttributes/shipCosmeticsCatalog；tools/patch-server.js 落盘 industryBlueprints 与 market.sqlite（含 seed_buy_orders/region_summaries/system_seed_summaries/price_history 衍生表）；首次启动自动调用 tools/patch-client.js 给客户端打静态表补丁（客户端需完全退出），之后按 client-patched.json 跳过。1.0.3 起客户端补丁写 types/typedogma/typelist/typematerials/本地化/infobubbles/涂装，跳过 requiredskillsfortypes（该表写入会崩市场详情）。1.0.4 直接覆盖四类采矿无人机结构/装甲/护盾/速度/采矿量，修 specialFuelBayCapacity 燃料舱，技能改 100km 控制范围与 10 架同时控制，无人机速度特性 150%，工业核心 1 分钟；不修改 dogmaeffects。1.0.5 解除 62632-62636 旗舰压缩装置对长须鲸级 28352 的精确船型限制，改为允许旗舰工业舰组 883，蓝鲸级可正常装配压缩装置。"
-  ],
+  "highlights": [],
   "history": [],
   "id": "evejs-lanjing-class",
   "publishedAt": "2026-11-30",
   "readme": [
-    "采掘者系列跟冥王系列无人机采掘速度大幅度加强，舰船属性全方位加强。解锁10个无人机可控，以及提高了无人机操控范围。"
+    "支持10架无人机，工业核心改成1分钟一轮，加强了采掘者系列无人机。"
   ],
   "repo": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-lanjing-class",
   "requiresRestart": true,
-  "sha256": "140ae8d92da44c703e43116203d2418f61ca006edeb288f160aaa9ac43a39d90",
-  "sizeBytes": 53944,
+  "sha256": "2293a36673affe1b2f0615114cd032d4342a4754e5e759f6de94212db33d5158",
+  "sizeBytes": 55078,
   "tags": [
     "舰船",
     "工业舰",
@@ -42,5 +40,5 @@
     "新船",
     "蓝鲸级"
   ],
-  "version": "1.0.5"
+  "version": "1.0.9"
 }
