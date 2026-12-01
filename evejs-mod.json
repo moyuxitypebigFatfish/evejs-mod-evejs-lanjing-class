@@ -5,7 +5,7 @@
     "name": "神秘大肥鱼"
   },
   "category": "玩法",
-  "changelog": "增加了皮肤，共享了长须鲸的皮肤",
+  "changelog": "修复了无人机加成不生效的问题",
   "conflicts": [],
   "delisted": false,
   "description": "新增一艘大肥鱼与联合矿业研发的蓝鲸级，属于长须鲸级的升级款。",
@@ -14,7 +14,7 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-lanjing-class/releases/download/v1.0.9/evejs-lanjing-class-1.0.9.zip"
+      "url": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-lanjing-class/releases/download/v1.0.11/evejs-lanjing-class-1.0.11.zip"
     }
   ],
   "evejsVersions": [
@@ -25,14 +25,14 @@
   "highlights": [],
   "history": [],
   "id": "evejs-lanjing-class",
-  "publishedAt": "2026-11-30",
+  "publishedAt": "2026-12-01",
   "readme": [
     "支持10架无人机，工业核心改成1分钟一轮，加强了采掘者系列无人机。"
   ],
   "repo": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-lanjing-class",
   "requiresRestart": true,
-  "sha256": "2293a36673affe1b2f0615114cd032d4342a4754e5e759f6de94212db33d5158",
-  "sizeBytes": 55078,
+  "sha256": "f92874861e1d355e48cddcede9bcc9b2006ca404057aa6c555f6d8829798509a",
+  "sizeBytes": 55799,
   "tags": [
     "舰船",
     "工业舰",
@@ -40,5 +40,5 @@
     "新船",
     "蓝鲸级"
   ],
-  "version": "1.0.9"
+  "version": "1.0.11"
 }
